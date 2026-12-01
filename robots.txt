@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://afariernest.com/sitemap.xml
+Sitemap: https://afari-ernest.vercel.app/sitemap.xml
