@@ -258,3 +258,27 @@ p { margin: 0 0 1em; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Donwell mock */
+a.browser { display: block; color: inherit; text-decoration: none; }
+.project-link { margin-top: 22px; }
+.donwell-mock { background: #fff; color: #22333d; font-family: Lato, Helvetica, Arial, sans-serif; }
+.dw-head { display: flex; align-items: baseline; gap: 8px; padding: 12px 16px; border-top: 3px solid #0f3a4f; }
+.dw-head b { font: italic 900 15px/1 Lato, Arial, sans-serif; text-transform: uppercase; color: #13a89e; }
+.dw-head small { font-size: 8px; letter-spacing: 2.5px; text-transform: uppercase; color: #2cbcb1; }
+.dw-head span { margin-left: auto; padding: 6px 12px; border-radius: 4px; background: #0f3a4f; color: #fff; font-size: 11px; }
+.dw-hero { position: relative; height: 250px; overflow: hidden; }
+.dw-hero img { width: 100%; height: 100%; object-fit: cover; object-position: 70% 20%; }
+.dw-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,28,44,.85), rgba(15,28,44,.35) 60%, transparent); }
+.dw-copy { position: absolute; z-index: 1; left: 18px; bottom: 18px; max-width: 58%; color: #fff; display: flex; flex-direction: column; gap: 8px; }
+.dw-copy small { font-size: 11px; opacity: .9; }
+.dw-copy strong { font: 900 22px/1.1 Lato, Arial, sans-serif; }
+.dw-btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.dw-btns span { padding: 6px 11px; border-radius: 999px; background: #1497b0; font: 700 9px Lato, sans-serif; letter-spacing: 1px; text-transform: uppercase; }
+.dw-btns .g { background: #4f9e2c; }
+.dw-strip { display: grid; grid-template-columns: repeat(5, 1fr); }
+.dw-strip span { padding: 10px 4px; text-align: center; color: #fff; font: 700 9px Lato, sans-serif; letter-spacing: 1px; text-transform: uppercase; background: #1497b0; }
+.dw-strip span:nth-child(2) { background: #0f4c6e; } .dw-strip span:nth-child(3) { background: #4f9e2c; } .dw-strip span:nth-child(4) { background: #0b7a40; } .dw-strip span:nth-child(5) { background: #3a86c8; }
+.dw-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 12px; }
+.dw-thumbs img { aspect-ratio: 4/3; width: 100%; object-fit: cover; border-radius: 6px; }
+@media (max-width: 560px) { .dw-copy { max-width: 80%; } .dw-copy strong { font-size: 18px; } .dw-hero { height: 220px; } }
